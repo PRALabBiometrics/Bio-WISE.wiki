@@ -1,0 +1,1 @@
+Reference: [Micheletto, M., Marcialis, G. L., Orrù, G., & Roli, F. (2021). Fingerprint recognition with embedded presentation attacks detection: are we ready?. IEEE Transactions on Information Forensics and Security, 16, 5338-5351.](https://ieeexplore.ieee.org/abstract/document/9579004)
